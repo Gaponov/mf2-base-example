@@ -1,0 +1,31 @@
+.header {
+  background: #1a1a2e;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  color: #e0e0ff;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+
+  &:hover {
+    color: #fff;
+  }
+}
+
+.main {
+  padding: 32px;
+  min-height: calc(100vh - 60px);
+}
+
+.loading {
+  text-align: center;
+  padding: 60px;
+  font-size: 18px;
+  color: #666;
+}

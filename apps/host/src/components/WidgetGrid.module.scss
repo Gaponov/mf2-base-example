@@ -1,0 +1,37 @@
+.heading {
+  margin-bottom: 28px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+// ── Slot placeholders ────────────────────────────────────────────────────────
+
+%slot-base {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 15px;
+}
+
+.loadingSlot {
+  @extend %slot-base;
+  background: #f8f9fa;
+  border: 2px dashed #dee2e6;
+  color: #6c757d;
+}
+
+.errorSlot {
+  @extend %slot-base;
+  background: #fff5f5;
+  border: 2px dashed #fc8181;
+  color: #c53030;
+}

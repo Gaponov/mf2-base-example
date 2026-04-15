@@ -1,0 +1,52 @@
+.breadcrumb {
+  margin-bottom: 24px;
+}
+
+.backLink {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #e0e0ff;
+  border-radius: 8px;
+  color: #1a1a2e;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: background 0.15s;
+
+  &:hover {
+    background: #c7c7ff;
+  }
+}
+
+.loading {
+  padding: 60px;
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+}
+
+.error {
+  padding: 40px;
+  background: #fff5f5;
+  border-radius: 12px;
+  border: 1px solid #fc8181;
+  color: #c53030;
+
+  h2 {
+    margin-bottom: 8px;
+  }
+
+  p {
+    margin-bottom: 20px;
+    color: #742a2a;
+  }
+}
+
+.notFound {
+  padding: 40px;
+  color: #666;
+
+  h2 {
+    margin-bottom: 20px;
+  }
+}

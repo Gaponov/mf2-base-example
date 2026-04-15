@@ -1,0 +1,41 @@
+{
+  "name": "mf2-base-example",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "nx run-many -t serve --all --parallel=11",
+    "build": "nx run-many -t build --all",
+    "serve:host": "nx serve host",
+    "build:host": "nx build host"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "nx": "18.3.4",
+    "@nx/devkit": "18.3.4",
+    "@module-federation/enhanced": "^0.24.1",
+    "webpack": "5.105.4",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.1.0",
+    "webpack-merge": "^5.10.0",
+    "ts-loader": "^9.5.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3",
+    "sass": "^1.79.0",
+    "sass-loader": "^16.0.0",
+    "css-loader": "^7.1.2",
+    "style-loader": "^4.0.0",
+    "html-webpack-plugin": "^5.6.3",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "concurrently": "^8.2.2"
+  },
+  "ts-node": {
+    "project": "tsconfig.node.json",
+    "transpileOnly": true
+  }
+}
